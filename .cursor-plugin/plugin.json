@@ -1,0 +1,6 @@
+{
+  "name": "pariter",
+  "version": "1.0.0",
+  "description": "Keeps your app's business rules in one plain rulebook and tells your coding agent when a change breaks one.",
+  "author": { "name": "Pariter" }
+}
